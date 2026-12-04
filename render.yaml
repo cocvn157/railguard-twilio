@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: railguard-voice-twilio
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 8794
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_PHONE_NUMBER
+        sync: false
+      - key: CHIEF_DISPATCHER_PHONE
+        sync: false
+      - key: ENFORCE_TWILIO_SIGNATURE
+        value: "true"

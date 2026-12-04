@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+*.mp4
+*.webm
+demo/*.mp4
+demo/*.webm
+.DS_Store
+coverage/
